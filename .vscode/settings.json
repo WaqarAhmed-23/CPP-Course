@@ -1,0 +1,37 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "iomanip": "cpp",
+        "random": "cpp",
+        "algorithm": "cpp"
+    },
+    "code-runner.runInTerminal": true,
+    "code-runner.saveFileBeforeRun": true,
+    "workbench.colorTheme": "Visual Studio 2017 Dark - C++",
+    "git.autoRepositoryDetection": true,
+    "git.branchRandomName.enable": false,
+    "git.confirmEmptyCommits": true,
+    "git.confirmForcePush": true,
+    "git.confirmNoVerifyCommit": true,
+    "git.confirmSync": true,
+    "git.countBadge": "all",
+    "git.decorations.enabled": true,
+    "git.detectSubmodules": true,
+    "git.enabled": false,
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default"
+            },
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "name": "SQL Local",
+            "database": "Company",
+            "username": "root",
+            "password": "Func_tion*(0"
+        }
+    ]
+}
